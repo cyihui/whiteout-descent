@@ -1,6 +1,8 @@
 # 白蚀速降 · Whiteout Descent
 
-[在线试玩](https://cyihui.github.io/whiteout-descent/) · v0.5.0 · 天际线 · 支持 WebGL 2 的浏览器
+[在线试玩](https://cyihui.github.io/whiteout-descent/) · v0.5.1 · 天际线 · 支持 WebGL 2 的浏览器
+
+在第 8 关感受雪壳断裂，切回中央雪脊能减少速度与稳定度损失。[雪崩追逐](https://cyihui.github.io/whiteout-descent/?route=WD5-3-1-1-1-0-0)中，侧面卷起粉雪时留意领先距离。
 
 默认进入经典无尽。按 1–4 或点选模式。新路线第一次进入时加载所需山面，进入预览后再按空格出发。
 

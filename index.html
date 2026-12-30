@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="白蚀速降">
   <meta name="theme-color" content="#0e1c2e">
-  <title>白蚀速降 · 天际线 v0.5.0 · Whiteout Descent</title>
+  <title>白蚀速降 · 天际线 v0.5.1 · Whiteout Descent</title>
   <style>
     html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #0e1c2e; color: #f4faff;
       overscroll-behavior: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent }
@@ -41,7 +41,7 @@
     <noscript>请启用 JavaScript。</noscript>
   </div>
   <div id="rotate"><i></i><b>请把手机横过来</b><p>如果画面没有转动，请先关闭系统的竖屏锁定</p></div>
-  <script src="index.js?v=5.0"></script>
+  <script src="index.js?v=5.1"></script>
   <script>
     // 安卓浏览器首次触摸后进入全屏横屏；不支持的浏览器（如 iPhone Safari）保持原样。
     if (matchMedia('(pointer: coarse)').matches) {
@@ -64,8 +64,8 @@
     (async () => {
       const missing = Engine.getMissingFeatures({threads: false});
       if (missing.length) throw new Error(missing.join(', '));
-      const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":30541276,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
-      config.mainPack = config.executable + '.pck?v=5.0';
+      const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":31173048,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+      config.mainPack = config.executable + '.pck?v=5.1';
       config.fileSizes[config.mainPack] = config.fileSizes[config.executable + '.pck'];
       await new Engine(config).startGame({
         onProgress(loaded, total) {
