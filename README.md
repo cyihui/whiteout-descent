@@ -1,6 +1,8 @@
 # 白蚀速降 · Whiteout Descent
 
-[在线试玩](https://cyihui.github.io/whiteout-descent/) · v0.5.1 · 天际线 · 支持 WebGL 2 的浏览器
+[在线试玩](https://cyihui.github.io/whiteout-descent/) · v0.5.3 · 天际线 · 支持 WebGL 2 的浏览器
+
+按 V 切换到头盔视角。跃出雪檐后轻按 K 空翻，观察里程下方的动作进度和前方的落点圈。滑手转体时镜头保持朝前。想看全身动作，可以在设置里开启「头盔视角 · 特技切追尾」。开启「降低晃动」可关闭镜头侧倾。
 
 在第 8 关感受雪壳断裂，切回中央雪脊能减少速度与稳定度损失。[雪崩追逐](https://cyihui.github.io/whiteout-descent/?route=WD5-3-1-1-1-0-0)中，侧面卷起粉雪时留意领先距离。
 
